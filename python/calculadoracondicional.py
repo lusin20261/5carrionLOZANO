@@ -39,7 +39,18 @@ while True:
         num2 = int(num2)
         print("el resultado de la divicion es:",num1/num2)
     elif opcion =="5":
-        print("gracias por usar la calculadora")
+        num1 = input("ingrese el primer numero")
+        num1 = int(num1)
+        num2 = input("ingrese el segundo numero")
+        num2 = int(num2)
+        print("el resultado de la potencia es",num1**num2)
+    elif opcion =="6":
+        num1 = input("ingrese el primer numero")
+        num1 = int(num1)
+        num2 = input("ingrese el segundo numero")
+        num2 = (num2)
+    elif opcion =="7":
+        print("gracias  por usar la calculadora")
         break
 
 print("====================")
