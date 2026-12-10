@@ -10,6 +10,7 @@ while True:
     print("4.-divicion")
     print("5.-potencia")
     print("6.-radicacion")
+    print("7.-salir")
     print("-------------------------------")
 
     opcion = input("elige una opcion: ")
@@ -52,7 +53,7 @@ while True:
         num2 =  int(num2)
         print( "la radicacion es",num1**(1/num2))
     elif opcion =="7":
-        print("gracias  por usar la calculadora")
+        print("gracias por usar la calculadora")
         break
 
 print("====================")
